@@ -15,7 +15,7 @@
 I build infrastructure with **Terraform on AWS**, ship it through **CI/CD pipelines** and care about tests that actually catch things. That part comes from my time in test automation.
 
 - **Education:** B.Sc. Software Engineering, IU Internationale Hochschule
-- **Experience:** Working student in test automation at Bayard GmbH (automated tests in Ruby, running in CI)
+- **Experience:** Working student in test automation (automated tests in Ruby, running in CI)
 - **Currently:** Preparing for AWS Certified Solutions Architect – Associate and HashiCorp Terraform Associate
 - **Looking for:** Junior Cloud / DevOps / Platform roles, remote in Germany or the EU, from January 2027
 - **Languages:** German (native), English (advanced), Spanish (basic)
