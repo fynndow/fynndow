@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Fynn 👋
+# Hi, I'm Fynn 
 
 **Junior Cloud & DevOps Engineer** · Bremen, Germany
 
