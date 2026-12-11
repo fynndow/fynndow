@@ -1,4 +1,4 @@
-# Hi, I'm Fynn 👋
+# Hi, I'm Fynn 
 
 **Junior Cloud & DevOps Engineer** from Bremen, Germany. I build infrastructure with **Terraform on AWS**, ship it through **CI/CD pipelines** and care about tests that actually catch things. That part comes from my time in test automation.
 
