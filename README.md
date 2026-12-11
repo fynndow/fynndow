@@ -4,7 +4,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="Fynn Metzner – Junior Cloud & DevOps Engineer" width="100%">
 </picture>
-
+<br>
 <a href="mailto:jobs@fynnmetzner.com"><img src="https://img.shields.io/badge/Open_to_work-from_Jan_2027-2EA043?style=for-the-badge" alt="Open to work from January 2027"></a>
 
 [jobs@fynnmetzner.com](mailto:jobs@fynnmetzner.com)
@@ -24,7 +24,7 @@ I build infrastructure with **Terraform on AWS**, ship it through **CI/CD pipeli
 ## Tech stack
 
 **Cloud & IaC** &nbsp;
-![AWS](https://img.shields.io/badge/AWS-30363D?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-30363D?style=flat-square&logo=terraform&logoColor=844FBA)
 
 **Containers & CI/CD** &nbsp;
