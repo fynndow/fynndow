@@ -57,5 +57,5 @@ I build infrastructure with **Terraform on AWS**, ship it through **CI/CD pipeli
 ---
 
 <div align="center">
-  <sub>Let's talk: <a href="mailto:jobs@fynnmetzner.com">jobs@fynnmetzner.com</a></sub>
+ 
 </div>
