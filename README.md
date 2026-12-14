@@ -9,7 +9,7 @@
 
 <a href="mailto:jobs@fynnmetzner.com"><img src="https://img.shields.io/badge/Open_to_work-from_Jan_2027-2EA043?style=for-the-badge" alt="Open to work from January 2027"></a>
 
-[jobs@fynnmetzner.com](mailto:jobs@fynnmetzner.com)
+
 
 </div>
 
